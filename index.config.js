@@ -76,6 +76,22 @@ var index_config_default = {
 ]},
   cms: {list: [
   {name: "🔞19q.cc", address: "https://19q.cc/api.php/provide/vod"},
+  
+  {name: "🔞91AV", address: "https://91av.cyou/api.php/provide/vod"},
+  {name: "🔞91精品", address: "https://91jpzyw.com/api.php/provide/vod/at/json"},
+  {name: "🔞小鸡", address: "https://api.xiaojizy.live/provide/vod"},
+  {name: "🔞淫水", address: "https://www.xrbsp.com/api/json.php"},
+  {name: "🔞香奶", address: "https://www.gdlsp.com/api/json.php"},
+  {name: "🔞优异", address: "https://a.uezy.pw/api.php/provide/vod"},
+  {name: "🔞白嫖", address: "https://www.kxgav.com/api/json.php"},
+  {name: "🔞美少", address: "https://www.msnii.com/api/xml.php"},
+  {name: "🔞大地", address: "https://dadiapi.com/api.php"},
+  {name: "🔞湿乐", address: "https://xxavs.com/api.php/provide/vod"},
+  {name: "🔞黄AV", address: "https://www.pgxdy.com/api/xml.php"},
+  {name: "🔞souav", address: "https://souavzy7.com/api.php/provide/vod"},
+  {name: "🔞幸资源", address: "https://xzybb1.com/api.php/provide/vod"},
+  {name: "🔞丝袜", address: "https://www.siwazyw.tv/api.php/provide/vod/at/json"},
+  
   {name: "🔞滴滴", address: "https://api.ddapi.cc/api.php/provide/vod"},
   {name: "🔞鸡坤", address: "https://jkunzyapi.com/api.php/provide/vod"},
   {name: "🔞TG资源", address: "https://tgzyz.pp.ua/api.php/provide/vod"},
